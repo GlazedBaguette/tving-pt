@@ -1,0 +1,84 @@
+{
+ "v": 5,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-11-25T03:07:32Z"
+ },
+ "lists": "css",
+ "format": {
+  "v": 1,
+  "shared": [
+   "project/deck.css"
+  ]
+ },
+ "title": "TVING PT 백본: NO THINK-ING, ON TV-ING",
+ "order": [
+  "cover",
+  "gap",
+  "threec",
+  "keyfind",
+  "question",
+  "closet",
+  "night",
+  "twelve",
+  "goal",
+  "goal2",
+  "target",
+  "why1",
+  "tension",
+  "shorts",
+  "insight",
+  "smp",
+  "tvott",
+  "unsaid",
+  "bigidea",
+  "exec1",
+  "exec2"
+ ],
+ "cover": "cover",
+ "sections": {
+  "s1": {
+   "description": "오프닝: 오늘 밤, 뭐 보지?",
+   "start": "cover"
+  },
+  "s2": {
+   "description": "01 시장: 이벤트를 따라 뒤집힌 2위, 3C, Key finding(작품이 끝난 날 열 이유가 없다).",
+   "start": "gap"
+  },
+  "s3": {
+   "description": "02 문제: 정말 볼 게 없었을까, 한 사람의 하루(아침 옷장, 밤 11시, 평균 12분).",
+   "start": "question"
+  },
+  "s4": {
+   "description": "03 목표: 광고 목표(이해·행동)와 마케팅 목표(비시즌 MAU 2위 탈환).",
+   "start": "goal"
+  },
+  "s5": {
+   "description": "04 타깃: 과녁(Bull's eye)과 왜 1인 가구인가.",
+   "start": "target"
+  },
+  "s6": {
+   "description": "05 인사이트: 많을수록 못 고른다. 고를 필요가 없으면 본다(숏폼). 볼 게 없다며 끄지만, 사실은 고르다 지친 것이다.",
+   "start": "tension"
+  },
+  "s7": {
+   "description": "06 해결: SMP와 재포지셔닝, TV+OTT(이미 갖고 있다), 말한 적도 보여 준 적도 없다, NO THINK-ING ON TV-ING.",
+   "start": "smp"
+  },
+  "s8": {
+   "description": "07 실행과 마무리.",
+   "start": "exec1"
+  }
+ },
+ "faces": {
+  "noto-sans-kr": {
+   "family": "Noto Sans KR",
+   "href": "https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400..900&display=swap"
+  },
+  "space-grotesk": {
+   "family": "Space Grotesk",
+   "href": "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400..700&display=swap"
+  }
+ },
+ "designSystems": []
+}
