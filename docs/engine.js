@@ -109,7 +109,16 @@
     return esc.replace(/^\[(\d+초)\]/, '<span class="t">$1</span>').replace(/\((클릭[^)]*)\)/g, '<b style="color:#FF153C">($1)</b>');
   }
 
+  function barColor() {
+    const el = slides[cur];
+    if (el.classList.contains('photo-slide') || el.querySelector('.blackout.visible')) return '#121116';
+    if (el.classList.contains('dark')) return '#121116';
+    const bg = getComputedStyle(el).backgroundColor;
+    return bg && bg !== 'rgba(0, 0, 0, 0)' ? bg : '#0B0B0D';
+  }
+
   function update() {
+    document.body.style.setProperty('--bar', barColor());
     $('count').innerHTML = `<b>${cur + 1}</b> / ${N}`;
     $('progress').style.width = ((cur + 1) / N * 100) + '%';
     $('notesBox').innerHTML = notes[cur] ? fmtNote(notes[cur]) : '<span style="color:#8A8A92">노트 없음</span>';

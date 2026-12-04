@@ -2,10 +2,15 @@
 :root{--ui-bg:rgba(18,17,22,.82);--ui-ink:#F4F4F6;--ui-mute:#8A8A92;--ui-red:#FF153C;}
 *{-webkit-tap-highlight-color:transparent;}
 html,body{margin:0;height:100%;background:#0B0B0D;overflow:hidden;}
+/* letterbox bars (4:3 screens etc.) take the current slide's background so the edges disappear */
+body{background:var(--bar,#0B0B0D);transition:background-color .38s ease;}
+body.presenter{background:#0B0B0D;}
 body{font-family:'Noto Sans KR',Arial,sans-serif;color:var(--ui-ink);-webkit-font-smoothing:antialiased;}
 
 /* ---- stage ---- */
-.deck{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0;overflow:hidden;background:#0B0B0D;}
+.deck{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0;overflow:hidden;background:transparent;}
+/* blackout step: the whole slide goes dark, so no light edge can show through */
+.deck>section:has(.blackout.visible){background:#121116;transition:background-color .3s ease-out;}
 .deck>section{position:absolute;left:0;top:0;width:1920px;height:1080px;box-sizing:border-box;overflow:hidden;display:none;z-index:0;}
 .deck>section.active{display:flex;z-index:2;}
 .deck>section.active.entering{animation:slideIn .38s ease-out both;}
@@ -72,6 +77,7 @@ body.show-overview .overview{display:block;}
 .static *,.static{animation:none !important;transition:none !important;}
 .static .fragment{opacity:1;}
 .static .fragment.blackout{opacity:0;}
+.static .ph-over .ph-line.fragment{opacity:1;transform:none;filter:none;}
 
 /* ---- presenter view (?presenter) ---- */
 body.presenter{overflow:auto;background:#0B0B0D;}
